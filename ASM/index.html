@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Music Website</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>My Music Website 🎵</h1>
+
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="login.html">Login</a>
+
+</nav>
+
+<div class="container">
+
+    <h2>Music Player</h2>
+    
+    <label>Select Song:</label>
+    
+    <select id="songSelect" onchange="changeSong()">
+    <option value="audio/test.mp3">Song 1</option>
+    <option value="audio/test1.mp3">Song 2</option>
+    <option value="audio/test2.mp3">Song 3</option>
+    </select>
+    
+    <br><br>
+    
+    <button onclick="playMusic()">▶ Play</button>
+    
+    <button onclick="pauseMusic()">⏸ Pause</button>
+    
+    <br><br>
+    
+    <audio id="song">
+    <source src="audio/test.mp3" type="audio/mp3">
+    </audio>
+    
+    </div>
+
+<footer>
+
+<p>© 2026 Music Website | Design by H</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
